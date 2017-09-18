@@ -2,8 +2,14 @@ Esta é a wiki do grupo de medição para o projeto [Me Representa](https://gith
 
 Integrantes:
 DiegoB. da M. França - 14/0136355
+
 Gabriel
+
 Lucas
+
 Mariana
+
 Ricardo
+
 Sannya
+
