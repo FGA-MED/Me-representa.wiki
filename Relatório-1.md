@@ -32,8 +32,8 @@
 
 #### 4.2.1. Descrição das Atividades da Fase de Planejamento do Processo
 
-| **Atividades** | **Descrição** | **Entrada** | **Saída** | **Responsáveis** |
-| :------: | :-----------: | :--------: |
+| **Atividades** | **Descrição** | **Entradas** | **Saídas** | **Responsáveis** |
+| :------: | :------------: | :--------: | :--------: | :--------: |
 | Definir contexto da organização| Define o contexto e os limites do projeto |   | Documentação do contexto | Equipe |
 | Identificar os objetivos estratégicos  | Identificar quais estratégias serão utilizadas durante o processo | Documento do contexto |  | Equipe  |
 | Identificar e entender as necessidades | Identificar e entender as principais necessidades da organização | Informações repassadas pelo cliente | Necessidade do cliente | Equipe e GPP |
