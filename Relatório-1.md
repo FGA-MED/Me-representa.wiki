@@ -28,6 +28,7 @@
 ### 4.2. Descrição das atividades do processo 
 ## 5. Cronograma 
 ## 6. Plano de Medição 
+O plano de medição será definido em um artefato a parte deste. Ele pode ser acessado [aqui](https://github.com/FGA-MED/Me-representa/wiki/Plano-de-medição)
 ## 7. Ferramentas
 ## 8. Resultados esperados
 ## 9. Referências bibliográficas
