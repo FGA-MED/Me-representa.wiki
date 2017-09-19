@@ -1,18 +1,15 @@
-Esta é a wiki do grupo de medição para o projeto [Me Representa](https://github.com/FGA-MED/Me-representa).
+#### Esta é a wiki do grupo de medição para o projeto [Me Representa](https://github.com/FGA-MED/Me-representa).
 
-Integrantes:
+#### Integrantes:
 
-Diego B. da M. França - 14/0136355
-
-Gabriel
-
-Lucas
-
-Mariana
-
-Ricardo
-
-Sannya
+| **Nome** | **Matrícula** | **Github** |
+| :------: | :-----------: | :--------: |
+| Diego B. da M. França | 14/0136355 |  |
+| Gabriel |  | |
+| Lucas |  | |
+| Mariana de S. Mendes | 14/0154027 | @marimendes |
+| Sannya |  |  |
+| Ricardo |  |  |
 
 
 
