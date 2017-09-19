@@ -5,11 +5,10 @@
 | **Nome** | **Matrícula** | **Github** |
 | :------: | :-----------: | :--------: |
 | Diego B. da M. França | 14/0136355 |  |
-| Gabriel |  | |
+| Gabriel Rodrigues Faria | 14/0168451 | [@gabrielrf97](https://github.com/gabrielrf97)  |
 | Lucas |  | |
 | Mariana de S. Mendes | 14/0154027 | @marimendes |
 | Sannya |  |  |
 | Ricardo |  |  |
-
 
 
