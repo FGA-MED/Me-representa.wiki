@@ -192,7 +192,7 @@ Além disso, os dados gerados também poderão servir para auxiliar em futuras m
 [4] SOMMERVILLE, Ian. *Engenharia de Software*: 8 ed. Rio de janeiro: Prentice-Hall, 2008.  
 [[5] FEITOSA, Cibele Maria de Ataíde Cavalcante. *Definição de Um Processo de Medição e Análise com Base nos Requisitos do CMMI*. Recife, 2004](http://repositorio.ufpe.br/bitstream/handle/123456789/2480/arquivo4662_1.pdf?sequence=1&isAllowed=y). Acesso em: 17 de setembro de 2017 às 23:45.  
 [[6] VON WANGANHEIM, Christiane Gresse. *Utilização do GQM no Desenvolvimento de Software*. Porto Alegre, 2000.] (http://www.casi.xpg.com.br/IDSI/Gqm.PDF). Acesso em: 17 de setembro de 2017 às 23:40.  
-[[7] Configurando Travis CI para um projeto com GhostDriver e Gradle](http://stefanteixeira.com.br/2014/09/01/configurando-travis-ci-para-um-projeto-com-ghostdriver-e-gradle/)  
-[[8] Integração Contínua com Travis-CI](https://www.mrprompt.com.br/2016/03/26/integracao-continua-travis-ci/)  
-[[9] Deciphering Ruby Code Metrics] (http://blog.codeclimate.com/blog/2013/08/07/deciphering-ruby-code-metrics/)  
-[[10] CodeClimate, Qualidade de Código e os Rubistas Sádicos] (http://www.akitaonrails.com/2014/01/30/codeclimate-qualidade-de-codigo-e-os-rubistas-sadicos)  
+[7] Configurando Travis CI para um projeto com GhostDriver e Gradle](http://stefanteixeira.com.br/2014/09/01/configurando-travis-ci-para-um-projeto-com-ghostdriver-e-gradle/)  
+[8] Integração Contínua com Travis-CI](https://www.mrprompt.com.br/2016/03/26/integracao-continua-travis-ci/)  
+[9] Deciphering Ruby Code Metrics] (http://blog.codeclimate.com/blog/2013/08/07/deciphering-ruby-code-metrics/)  
+[10] CodeClimate, Qualidade de Código e os Rubistas Sádicos] (http://www.akitaonrails.com/2014/01/30/codeclimate-qualidade-de-codigo-e-os-rubistas-sadicos)  
