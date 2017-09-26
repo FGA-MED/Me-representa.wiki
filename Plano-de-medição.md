@@ -152,16 +152,16 @@ Esse processo representa o desenvolvimento em pares e a submissão do código pa
 <tr>
   <td colspan="3">
 <ol>
-<li>**Q1.** O código é de fácil manutenção?</li>
-<li>**Q2.** Como o código está em relação a complexidade ciclomática e duplicação de código?</li>
-<li>**Q3.** Qual a taxa de cobertura de testes unitários?</li>
+<li>Q1. O código é de fácil manutenção?</li>
+<li>Q2. Como o código está em relação a complexidade ciclomática e duplicação de código?</li>
+<li>Q3. Qual a taxa de cobertura de testes unitários?</li>
 
 <ol>
 </td>
   <td colspan="3">
 <ol>
-<li>**Tempo:** O tempo restante para a entrega do produto.</li>
-<li>**Boas práticas:** O uso de boas práticas no desenvolvimento do software.</li>
+<li>Tempo: O tempo restante para a entrega do produto.</li>
+<li>Boas práticas: O uso de boas práticas no desenvolvimento do software.</li>
 
 </ol>
 </td>
@@ -179,17 +179,17 @@ Esse processo representa o desenvolvimento em pares e a submissão do código pa
 <tr>
   <td colspan="3">
 <ol>
-<li>**Q1.** Espera-se que o código seja manutenível a ponto de outros desenvolvedores poderem dar continuidade ao projeto.</li>
-<li>**Q2.** Espera-se que a complexidade ciclomática esteja entre 1 e 2 e que não ocorra muita duplicação de código.</li>
-<li>**Q3.** Espera-se que a taxa de cobertura de testes unitário seja de 90%.</li>
+<li>Q1. Espera-se que o código seja manutenível a ponto de outros desenvolvedores poderem dar continuidade ao projeto.</li>
+<li>Q2. Espera-se que a complexidade ciclomática esteja entre 1 e 2 e que não ocorra muita duplicação de código.</li>
+<li>Q3. Espera-se que a taxa de cobertura de testes unitário seja de 90%.</li>
 
 </ol>
 </td>
   <td colspan="3">
 <ol>
-<li>**Tempo:** A qualidade do produto pode ser deixada de lado pela falta de tempo para entrega final.
+<li>Tempo: A qualidade do produto pode ser deixada de lado pela falta de tempo para entrega final.
 </li>
-<li>**Boas práticas:** A falta de uso de boas práticas pode levar ao desenvolvimento de um software de difícil manutenção.
+<li>Boas práticas: A falta de uso de boas práticas pode levar ao desenvolvimento de um software de difícil manutenção.
 </li>
 
 </ol>
@@ -213,16 +213,16 @@ Esse processo representa o desenvolvimento em pares e a submissão do código pa
 <tr>
   <td colspan="3">
 <ol>
-<li>**Q1.** A equipe de desenvolvimento está sendo produtiva?</li>
-<li>**Q2.** Quanto tempo cada membro da equipe disponibiliza para desenvolvimento?</li>
-<li>**Q3.** Existe discrepância entre a quantidade de pontos de sprint realizada entre os membros?</li>
+<li>Q1. A equipe de desenvolvimento está sendo produtiva?</li>
+<li>Q2. Quanto tempo cada membro da equipe disponibiliza para desenvolvimento?</li>
+<li>Q3. Existe discrepância entre a quantidade de pontos de sprint realizada entre os membros?</li>
 
 <ol>
 </td>
   <td colspan="3">
 <ol>
-<li>**Conhecimento técnico:**  A diferença de conhecimento técnico entre os membros de desenvolvimento.</li>
-<li>**Motivação:** A falta de motivação de algum membro.</li>
+<li>Conhecimento técnico:  A diferença de conhecimento técnico entre os membros de desenvolvimento.</li>
+<li>Motivação: A falta de motivação de algum membro.</li>
 
 </ol>
 </td>
@@ -240,21 +240,21 @@ Esse processo representa o desenvolvimento em pares e a submissão do código pa
 <tr>
   <td colspan="3">
 <ol>
-<li>**Q1.** Espera-se que a equipe seja produtiva o suficiente para entregar o produto no final do projeto.</li>
-<li>**Q2.** Espera-se que cada membro dedique 10 horas semanais ao projeto.</li>
-<li>**Q3.** Espera-se que não haja discrepância de conhecimento, produtividade e pontos realizados por sprint entre os membro.</li>
+<li>Q1. Espera-se que a equipe seja produtiva o suficiente para entregar o produto no final do projeto.</li>
+<li>Q2. Espera-se que cada membro dedique 10 horas semanais ao projeto.</li>
+<li>Q3. Espera-se que não haja discrepância de conhecimento, produtividade e pontos realizados por sprint entre os membro.</li>
 
 </ol>
 </td>
   <td colspan="3">
 <ol>
-<li>**Conhecimento técnico:**  Se a equipe não possuir conhecimento técnico alinhado: `Aumento do tempo de desenvolvimento.`
-`Redução do número de pontos de sprint entregues.`
+<li>Conhecimento técnico:  Se a equipe não possuir conhecimento técnico alinhado: Aumento do tempo de desenvolvimento.
+Redução do número de pontos de sprint entregues.
 
 </li>
-<li>**Motivação:**  Se a equipe ou algum membro não estiver motivado:
-`Não cumprimento das horas semanais.`
-`Falta de produtividade durante o desenvolvimento.`</li>
+<li>Motivação:  Se a equipe ou algum membro não estiver motivado:
+Não cumprimento das horas semanais.
+Falta de produtividade durante o desenvolvimento.</li>
 
 </ol>
 </td>
@@ -277,15 +277,15 @@ Esse processo representa o desenvolvimento em pares e a submissão do código pa
 <tr>
   <td colspan="3">
 <ol>
-<li>**Q1.**  O processo de desenvolvimento ágil está sendo realizado corretamente?</li>
-<li>**Q2.** É feito o planejamento, a retrospectiva e a revisão da sprint?</li>
-<li>**Q3.** Ocorre daily meeting com todos os membros?</li>
+<li>Q1. O processo de desenvolvimento ágil está sendo realizado corretamente?</li>
+<li>Q2. É feito o planejamento, a retrospectiva e a revisão da sprint?</li>
+<li>Q3. Ocorre daily meeting com todos os membros?</li>
 
 <ol>
 </td>
   <td colspan="3">
 <ol>
-<li>**Equipe do projeto:**  A equipe do projeto deve estar motivada e disponível para a realização das práticas ágeis.</li>
+<li>Equipe do projeto:  A equipe do projeto deve estar motivada e disponível para a realização das práticas ágeis.</li>
 
 </ol>
 </td>
@@ -303,17 +303,17 @@ Esse processo representa o desenvolvimento em pares e a submissão do código pa
 <tr>
   <td colspan="3">
 <ol>
-<li>**Q1.** Espera-se que o processo ágil esteja sendo seguido à risca.</li>
-<li>**Q2.** Espera-se que em toda sprint seja feito planejamento, retrospectiva e revisão da sprint.</li>
-<li>**Q3.** Espera-se que seja realizado daily meeting cinco vezes na semana com a presença de todos os membros.</li>
+<li>Q1. Espera-se que o processo ágil esteja sendo seguido à risca.</li>
+<li>Q2. Espera-se que em toda sprint seja feito planejamento, retrospectiva e revisão da sprint.</li>
+<li>Q3. Espera-se que seja realizado daily meeting cinco vezes na semana com a presença de todos os membros.</li>
 
 </ol>
 </td>
   <td colspan="3">
 <ol>
-<li>**Equipe do projeto:**  Se a equipe do projeto não estiver motivada e disponível:
-`Não comparecimento de algum membro à alguma reunião.`
-`Não realização de algum dos rituais ágeis.`
+<li>Equipe do projeto:  Se a equipe do projeto não estiver motivada e disponível:
+Não comparecimento de algum membro à alguma reunião.
+Não realização de algum dos rituais ágeis.
 
 </li>
 
@@ -373,7 +373,7 @@ Abaixo estão os objetivos por extenso junto comas respectivas questões.
 </tr>
 <tr>
   <th>Fórmula</th>
-  <td>`X = Y`
+  <td>X = Y
       onde
       Y = Massa de duplicidade de código
 </td>
@@ -384,17 +384,17 @@ Abaixo estão os objetivos por extenso junto comas respectivas questões.
 </tr>
 <tr>
   <th>Coleta</th>
-  <td>**Procedimento:** A contagem é realizada de forma automática pela ferramenta Code Climate.</td>
+  <td>Procedimento: A contagem é realizada de forma automática pela ferramenta Code Climate.</td>
 </tr>
 <tr>
   <th>Análise</th>
-  <td>**Procedimento:** Coletar o valor fornecido pela ferramenta e comparar com a meta.
+  <td>Procedimento: Coletar o valor fornecido pela ferramenta e comparar com a meta.
 A massa de duplicidade entre trechos do código deve ser menor que a meta. Acima disso, é necessário que o time revise o trecho para analisar a necessidade de refatoração.
 </td>
 </tr>
 <tr>
   <th>Meta</th>
-  <td>**Aceitável:**
+  <td>Aceitável:
 A massa de duplicidade entre trechos do código deve ser menor que 40 para JavaScript e menor que 32 para Python.
 </td>
 </tr>
@@ -409,7 +409,7 @@ A massa de duplicidade entre trechos do código deve ser menor que 40 para JavaS
 </tr>
 <tr>
   <th>Fórmula</th>
-  <td>`X = Y`
+  <td>X = Y
       onde
       Y = Número de caminhos independentes possíveis que percorrem  um algoritmo.
 </td>
@@ -420,22 +420,22 @@ A massa de duplicidade entre trechos do código deve ser menor que 40 para JavaS
 </tr>
 <tr>
   <th>Coleta</th>
-  <td>**Procedimento:**  A contagem é realizada de forma automática pela ferramenta Code Climate.</td>
+  <td>Procedimento:  A contagem é realizada de forma automática pela ferramenta Code Climate.</td>
 </tr>
 <tr>
   <th>Análise</th>
-  <td>**Procedimento:** Coletar o valor fornecido pela ferramenta e verificar se está de acordo com a meta:
-<li>`Medida a ser tomada se o valor for até o aceitável:
-Manter as práticas de desenvolvimento a fim de evitar que a complexidade dos métodos cresça.`
-<li>`Medida a ser tomada se o valor for maior que a meta: Direcionar atenção da equipe para a complexidade do código e criar pendências e tarefas de refatoração.`
+  <td>Procedimento: Coletar o valor fornecido pela ferramenta e verificar se está de acordo com a meta:
+<li>Medida a ser tomada se o valor for até o aceitável:
+Manter as práticas de desenvolvimento a fim de evitar que a complexidade dos métodos cresça.
+<li>Medida a ser tomada se o valor for maior que a meta: Direcionar atenção da equipe para a complexidade do código e criar pendências e tarefas de refatoração.
 
 </td>
 </tr>
 <tr>
   <th>Meta</th>
-  <td>**Aceitável:**
-  <li>`Valor aceitável: Abaixo de 25`
-  <li>`Valor alarmante: Maior ou igual a 25`
+  <td>Aceitável:
+  <li>Valor aceitável: Abaixo de 25
+  <li>Valor alarmante: Maior ou igual a 25
 </td>
 </tr>
 </table>
@@ -449,7 +449,7 @@ Manter as práticas de desenvolvimento a fim de evitar que a complexidade dos m�
 </tr>
 <tr>
   <th>Fórmula</th>
-  <td>`P = (C / T) * 100`
+  <td>P = (C / T) * 100
 
 onde
 P = porcentagem,
@@ -463,23 +463,23 @@ T  = número total de linhas que deveriam estar em conformidade.
 </tr>
 <tr>
   <th>Coleta</th>
-  <td>**Procedimento:**  A contagem será feita pela ferramenta codeclimate, que vai analisar o código em python baseado na folha de estilo pep8.</td>
+  <td>Procedimento: A contagem será feita pela ferramenta codeclimate, que vai analisar o código em python baseado na folha de estilo pep8.</td>
 </tr>
 <tr>
   <th>Análise</th>
-  <td>**Procedimento:** Coletar o valor fornecido pela ferramenta e compará-lo com a meta definida.
+  <td>Procedimento: Coletar o valor fornecido pela ferramenta e compará-lo com a meta definida.
 <li>Medida a ser tomada caso o valor obtido seja maior ou igual a meta (caso positivo):
-`Continuar construindo o código baseado na folha de estilo.`
+Continuar construindo o código baseado na folha de estilo.
 <li>Medida a ser tomada caso o valor obtido seja menor do que a meta (caso negativo):
-`Procurar pelas partes do código que não se adequam a folha de estilo e corrigi-las, a fim de se obter o valor estipulado como meta.`
+Procurar pelas partes do código que não se adequam a folha de estilo e corrigi-las, a fim de se obter o valor estipulado como meta.
 </td>
 </tr>
 <tr>
   <th>Meta</th>
-  <td>**Aceitável:**
-  <li>`Valor ótimo: Entre 81% e 100%`
-  <li>`Valor aceitável: Entre de 51% e 80%`
-  <li>`Valor alarmante: Menor ou igual a 50%`
+  <td>Aceitável:
+  <li>Valor ótimo: Entre 81% e 100%
+  <li>Valor aceitável: Entre de 51% e 80%
+  <li>Valor alarmante: Menor ou igual a 50%
 </td>
 </tr>
 </table>
@@ -494,7 +494,7 @@ T  = número total de linhas que deveriam estar em conformidade.
 </tr>
 <tr>
   <th>Fórmula</th>
-  <td>`P = (M/T) * 100`,
+  <td>P = (M/T) * 100,
 sendo
 P a porcentagem,
 M o número de métodos feitos e
@@ -508,24 +508,24 @@ T o número de métodos testados.
 </tr>
 <tr>
   <th>Coleta</th>
-  <td>**Procedimento:** A contagem será feita pela ferramenta Travis CI. </td>
+  <td>Procedimento: A contagem será feita pela ferramenta Travis CI. </td>
 </tr>
 <tr>
   <th>Análise</th>
-  <td>**Procedimento:** Coletar o valor fornecido pela ferramenta e compará-lo com a meta definida.
+  <td>Procedimento: Coletar o valor fornecido pela ferramenta e compará-lo com a meta definida.
 <li>Medida a ser tomada caso o valor obtido seja maior ou igual a meta (caso positivo):
-`Continuar desenvolvendo testes para os blocos de códigos desenvolvidos, a fim de manter a cobertura igual ou maior do que a estipulada.`
+Continuar desenvolvendo testes para os blocos de códigos desenvolvidos, a fim de manter a cobertura igual ou maior do que a estipulada.
 <li>Medida a ser tomada caso o valor obtido seja menor do que a meta (caso negativo):
-`Procurar pelas partes do código que não possuem testes unitários e desenvolvê-los, a fim de obter a cobertura de testes unitários previamente estipulada.`
+Procurar pelas partes do código que não possuem testes unitários e desenvolvê-los, a fim de obter a cobertura de testes unitários previamente estipulada.
 
 </td>
 </tr>
 <tr>
   <th>Meta</th>
-  <td>**Aceitável:**
-  <li>`Valor ótimo: Acima de 90%`
-  <li>`Valor aceitável: Entre de 70% e 90%`
-  <li>`Valor alarmante: Menor 70%`
+  <td>Aceitável:
+  <li>Valor ótimo: Acima de 90%
+  <li>Valor aceitável: Entre de 70% e 90%
+  <li>Valor alarmante: Menor 70%
 </td>
 </tr>
 </table>
@@ -542,7 +542,7 @@ T o número de métodos testados.
 </tr>
 <tr>
   <th>Fórmula</th>
-  <td>`M = (T1 + T2 + … + TN)  /  N`
+  <td>M = (T1 + T2 + … + TN)  /  N
 
 onde:
 M = Média de horas trabalhadas pela equipe na semana,
@@ -576,7 +576,7 @@ N = Total de membros da equipe
 </tr>
 <tr>
   <th>Fórmula</th>
-  <td>`PE = (P1 + P2 + … + PN)`
+  <td>PE = (P1 + P2 + … + PN)
 
 onde:
 PE = Pontos entregues na sprint e
@@ -609,8 +609,8 @@ PN = Pontos que cada história de usuário entregue vale
 </tr>
 <tr>
   <th>Fórmula</th>
-  <td><li>`M = (P1 + P2 + … + PN) / N`;
-<li>`DP = ((P1 - M) + (P2 - M) + … + (PN - M)) / N`
+  <td><li>M = (P1 + P2 + … + PN) / N;
+<li>DP = ((P1 - M) + (P2 - M) + … + (PN - M)) / N
 
 onde:
 M = Média de pontos entregues pelos pares na sprint,
@@ -648,9 +648,9 @@ DP = Desvio padrão da pontuação entregue pelos pares na sprint
 </tr>
 <tr>
   <th>Fórmula</th>
-  <td><li>`P = sim/não`
-<li>`T = sim/não`
-<li>`R = sim/não`</li>
+  <td><li>P = sim/não
+<li>T = sim/não
+<li>R = sim/não</li>
 
 onde
 P = se o planejamento foi feito em uma determinada sprint,
@@ -685,7 +685,7 @@ R = se a revisão foi feita em uma determinada sprint
 </tr>
 <tr>
   <th>Fórmula</th>
-  <td>`F = N`
+  <td>F = N
 
 onde
 N = o número de vezes que as Daily meeting são feitas no período de uma semana
@@ -717,7 +717,7 @@ N = o número de vezes que as Daily meeting são feitas no período de uma seman
 </tr>
 <tr>
   <th>Fórmula</th>
-  <td>`M = Q/N`
+  <td>M = Q/N
 
 onde
 Q = é a soma da quantidade de integrantes presentes em todas as reuniões e
