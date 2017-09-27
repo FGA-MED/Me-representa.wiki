@@ -9,6 +9,6 @@
 | Lucas |  | |
 | Mariana de S. Mendes | 14/0154027 | [@marimendes](https://github.com/marimendes) |
 | Sannya |  |  |
-| Ricardo |  |  |
+| Ricardo Lima Canela | 13/0132233 | [@ricardocanela](https://github.com/ricardocanela)  |
 
 
