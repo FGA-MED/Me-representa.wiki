@@ -346,11 +346,9 @@ Abaixo estão os objetivos por extenso junto comas respectivas questões.
 
 **O2:** Analisar a equipe de desenvolvimento com o propósito de entender, controlar e monitorar a produtividade sob o ponto de vista do gerente da equipe no contexto do projeto Me Representa.
 
-`O2Q1: Quantas horas por semana a equipe dedica ao desenvolvimento do software?`
+`O2Q1: Qual a produtividade da equipe por sprint?`
 
-`O2Q2: Qual a produtividade da equipe por sprint?`
-
-`O2Q3: Qual a discrepância entre as pontuações dos pares da equipe por sprint?`
+`O2Q2: Qual a discrepância entre as pontuações dos pares da equipe por sprint?`
 
 ### 4.3. Objetivo 3
 
